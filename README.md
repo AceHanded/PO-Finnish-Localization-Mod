@@ -1,7 +1,7 @@
 # Penumbra: Overture Finnish Localization Mod
 
 [![License](https://img.shields.io/github/license/AceHanded/PO-Finnish-Localization-Mod?style=for-the-badge)](https://github.com/AceHanded/PO-Finnish-Localization-Mod/blob/main/LICENSE)
-[![NexusMods](https://img.shields.io/badge/Nexus_Mods-v1.0.0-orange?style=for-the-badge&logo=nexusmods)](https://www.nexusmods.com/penumbraoverture/mods/12)
+[![NexusMods](https://img.shields.io/badge/Nexus_Mods-v1.0.1-orange?style=for-the-badge&logo=nexusmods)](https://www.nexusmods.com/penumbraoverture/mods/12)
 [![GitHubStars](https://img.shields.io/github/stars/AceHanded/PO-Finnish-Localization-Mod?style=for-the-badge&logo=github&labelColor=black)](https://github.com/AceHanded/PO-Finnish-Localization-Mod)
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/acehand)
 

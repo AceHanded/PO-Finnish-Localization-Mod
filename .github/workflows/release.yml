@@ -2,21 +2,21 @@ name: Release
 
 on:
   push:
+    tags:
+      - 'v*.*.*'
 
 permissions:
   contents: write
 
 jobs:
-  build-and-release:
+  release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - name: Package Release
-        if: github.ref_type == 'tag'
         run: zip -r PO-Finnish-Localization-${{ github.ref_name }}.zip redist/
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v3
-        if: github.ref_type == 'tag'
         with:
           files: PO-Finnish-Localization-${{ github.ref_name }}.zip
           generate_release_notes: true
